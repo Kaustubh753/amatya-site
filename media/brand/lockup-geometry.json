@@ -1,0 +1,65 @@
+{
+ "units": "lockup user units (same as amatya-lockup.svg viewBox)",
+ "lockup_viewBox": [
+  91,
+  101,
+  1352,
+  808
+ ],
+ "mark_box": [
+  444,
+  125,
+  1092,
+  615
+ ],
+ "name_box": [
+  115,
+  628,
+  1419,
+  762
+ ],
+ "subtitle_box": [
+  211,
+  810,
+  1314,
+  885
+ ],
+ "mark_svg_viewBox": [
+  159,
+  260,
+  761,
+  581
+ ],
+ "mark_svg_content_box_in_its_viewBox": [
+  168,
+  269,
+  911,
+  832
+ ],
+ "mark_transform_into_lockup": {
+  "scale": 0.8721399730820996,
+  "translate": [
+   297.48048452220723,
+   -109.60565275908479
+  ]
+ },
+ "mark_svg_element_box": [
+  436.151,
+  117.151,
+  663.699,
+  506.713
+ ],
+ "name_svg_element_box": [
+  111,
+  624,
+  1312,
+  142
+ ],
+ "subtitle_svg_element_box": [
+  207,
+  806,
+  1111,
+  83
+ ],
+ "note": "All boxes are [x, y, w, h] in lockup units (the amatya-lockup.svg viewBox). mark/name/subtitle *_svg_element_box are where to place amatya-mark.svg, amatya-name.svg and amatya-subtitle.svg so that the three files line up exactly as in the lockup. mark_box/name_box/subtitle_box (x0,y0,x1,y1) are ink bounds."
+}

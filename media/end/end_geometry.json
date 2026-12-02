@@ -1,0 +1,37 @@
+{
+ "film_frame_px": [
+  1920,
+  1080
+ ],
+ "mark_svg": "brand/amatya-mark.svg (viewBox 159 260 761 581)",
+ "mark_box_in_film_px": {
+  "left": 561.97,
+  "top": 237.74,
+  "width": 796.09,
+  "height": 607.79
+ },
+ "mark_box_as_fraction_of_film": {
+  "cx": 0.50001,
+  "cy": 0.50152,
+  "width": 0.41463,
+  "height": 0.56277
+ },
+ "glow_png": "end/logo_glow.png",
+ "glow_box_relative_to_mark_box": {
+  "pad_px_at_film_scale": 460,
+  "note": "glow box = mark box expanded by PAD on every side; scale PAD with the same factor as the mark"
+ },
+ "glow_blend": "mix-blend-mode: plus-lighter (fallback: screen). Premultiplied colour equals the additive glow measured from the film.",
+ "mobile_crop_of_final_frame": {
+  "x": 528,
+  "y": 0,
+  "w": 864,
+  "h": 1080,
+  "note": "mobile frames are 640x800 = this crop scaled by 0.7407"
+ },
+ "glow_png_size_px": [
+  858,
+  764
+ ],
+ "glow_png_note": "PNG is stored at half resolution: display it at (mark width + 2*PAD) x (mark height + 2*PAD) in film-scale units"
+}

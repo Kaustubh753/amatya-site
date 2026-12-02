@@ -1,0 +1,2 @@
+{ "name": "Amatya", "short_name": "Amatya", "start_url": "/", "display": "browser", "background_color": "#ffffff", "theme_color": "#463b1c",
+  "icons": [ { "src": "/media/brand/icon_192.png", "sizes": "192x192", "type": "image/png" }, { "src": "/media/brand/icon_512.png", "sizes": "512x512", "type": "image/png" } ] }
